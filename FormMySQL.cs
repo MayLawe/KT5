@@ -63,7 +63,6 @@ namespace WinFormProject
         };
         public void AddToForm(Form form)
         {
-            // Настройка полей ввода и меток
             _idLabel.AutoSize = true;
             _idLabel.Location = new Point(10, 10); // Координата X,Y на форме
             form.Controls.Add(_idLabel);
@@ -85,7 +84,6 @@ namespace WinFormProject
             _emailOfPersonTB.Location = new Point(80, 70);
             form.Controls.Add(_emailOfPersonTB);
 
-            // Кнопка вставки данных
             _insertDataButton.Text = "Сохранить";
             _insertDataButton.Location = new Point(10, 100);
             form.Controls.Add(_insertDataButton);
@@ -214,3 +212,4 @@ namespace WinFormProject
 
 
         
+
